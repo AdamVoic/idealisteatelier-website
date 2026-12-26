@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <rect width="64" height="64" fill="#181716" />
+  <rect x="4" y="4" width="56" height="56" fill="none" stroke="#B89B6A" stroke-width="1" stroke-opacity="0.7" />
+  <!-- Delicate tailoring needle crossing diagonally -->
+  <line x1="15" y1="49" x2="49" y2="15" stroke="#B89B6A" stroke-width="0.9" stroke-opacity="0.5" />
+  <ellipse cx="46.5" cy="17.5" rx="2.4" ry="1.05" transform="rotate(-45 46.5 17.5)" fill="#181716" stroke="#B89B6A" stroke-width="0.9" stroke-opacity="0.85" />
+  <!-- Serif Monogram I -->
+  <path d="M18 19 H26 M22 19 V45 M18 45 H26" fill="none" stroke="#FAF7F1" stroke-width="2.1" stroke-linecap="square" />
+  <!-- Serif Monogram A -->
+  <path d="M29.5 45 L38.5 19 L47.5 45 M33 36 H44 M27 45 H32.5 M44.5 45 H50" fill="none" stroke="#B89B6A" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter" />
+</svg>

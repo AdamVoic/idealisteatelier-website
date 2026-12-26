@@ -1,0 +1,6 @@
+{
+  "name": "IDEALISTE ATELIER",
+  "description": "Drabužių taisymo ir individualaus siuvimo ateljė Kauno centre (I. Kanto g. 18). Kruopštus pritaikymas, suknelių ir kostiumų koregavimas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
